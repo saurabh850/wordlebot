@@ -1,4 +1,4 @@
-import os 
+import os
 import random
 import asyncio
 from dataclasses import dataclass, field
@@ -12,15 +12,14 @@ import discord
 from discord import app_commands
 from discord.ext import commands
 
-# ================== CONFIG ==================
+
+# Load bot configuration and environment variables
 TOKEN = os.getenv("DISCORD_TOKEN")
 WORD_LENGTH = 5
 MAX_GUESSES = 6
 WORDLIST_FILE = "wordle_words.json"
 QUIZ_DATA_DIR = "quiz_data"
-# ============================================
 
-# ---------- WORDLE WORD LIST ----------
 
 def load_word_list(path: str, length: int):
     with open(path, "r", encoding="utf-8") as f:
@@ -33,9 +32,7 @@ def load_word_list(path: str, length: int):
 WORD_LIST = load_word_list(WORDLIST_FILE, WORD_LENGTH)
 WORD_SET = set(WORD_LIST)
 
-# ---------- QUIZ DATA (CATEGORIES) ----------
 
-# key: (label, filename)
 CATEGORY_DEFS: Dict[str, Tuple[str, str]] = {
     "games": ("🎮 Games", "games.json"),
     "science": ("🔬 Science", "science.json"),
@@ -48,7 +45,7 @@ CATEGORY_DEFS: Dict[str, Tuple[str, str]] = {
     "music": ("🎵 Music", "music.json"),
 }
 
-# Loaded questions per category key
+
 QUIZ_POOLS: Dict[str, List[dict]] = {}
 
 
@@ -82,7 +79,7 @@ def load_quiz_pools():
             print(f"[WARN] No usable questions in {path}")
         pools[key] = cleaned
 
-    # "all" category = union of all
+
     all_questions: List[dict] = []
     for key in CATEGORY_DEFS.keys():
         all_questions.extend(pools.get(key, []))
@@ -101,7 +98,6 @@ def get_category_label(key: str) -> str:
 
 load_quiz_pools()
 
-# ================== WORDLE LOGIC ==================
 
 def score_guess(guess: str, answer: str) -> str:
     """
@@ -113,13 +109,13 @@ def score_guess(guess: str, answer: str) -> str:
     result = ["⬛"] * len(guess)
     answer_chars = list(answer)
 
-    # First pass: greens
+
     for i, (g, a) in enumerate(zip(guess, answer)):
         if g == a:
             result[i] = "🟩"
-            answer_chars[i] = None  # mark as used
+            answer_chars[i] = None
 
-    # Second pass: yellows
+
     for i, g in enumerate(guess):
         if result[i] == "🟩":
             continue
@@ -138,8 +134,6 @@ class WordleGame:
     finished: bool = False
     winner_id: Optional[int] = None
 
-
-# ================== QUIZ LOGIC (COMPETITIVE) ==================
 
 @dataclass
 class QuizQuestion:
@@ -161,7 +155,7 @@ class QuizGame:
     total_questions: int = 10
     asked_questions: int = 0
     attempted_this_question: Set[int] = field(default_factory=set)
-    # NEW: flag to prevent multiple "resolutions" of the same question
+
     question_closed: bool = False
 
 
@@ -171,7 +165,7 @@ LETTER_TO_INDEX = {"A": 0, "B": 1, "C": 2, "D": 3}
 def make_quiz_question(category_key: str) -> QuizQuestion:
     pool = QUIZ_POOLS.get(category_key) or []
     if not pool:
-        # fallback to "all" if this category is empty
+
         pool = QUIZ_POOLS.get("all") or []
         if not pool:
             raise RuntimeError("No questions available at all.")
@@ -200,41 +194,37 @@ def format_quiz_leaderboard(game: QuizGame) -> str:
     return "\n".join(lines)
 
 
-# ================== BOT CLASS ==================
-
 class WordleBot(commands.Bot):
     def __init__(self):
         intents = discord.Intents.default()
-        intents.message_content = True  # needed to read quiz answers
+        intents.message_content = True
         super().__init__(command_prefix="!", intents=intents)
 
-        # Wordle
+
         self.games: Dict[Tuple[int, int], WordleGame] = {}
         self.scores: Dict[Tuple[int, int], Dict[int, int]] = {}
 
-        # Quiz competitive per (guild, channel)
+
         self.quiz_competitive: Dict[Tuple[int, int], QuizGame] = {}
 
     async def setup_hook(self) -> None:
-        # Initialize Database
+
         import database
         database.initialize_database()
-        
-        # Load Cogs
+
+
         await self.load_extension("cogs.economy")
         await self.load_extension("cogs.shop")
         await self.load_extension("cogs.marriage")
         await self.load_extension("cogs.fight")
-        
+
         await self.tree.sync()
 
     async def on_ready(self):
         print(f"Logged in as {self.user} (ID: {self.user.id})")
         print("------")
-        # Sync commands globally to ensure they appear
-        # Note: Global sync can take up to an hour. For instant sync, use guild object.
-        # But since we don't have the guild ID hardcoded, we'll strive for global sync.
-        # However, to be safe, let's try to sync when ready as well.
+
+
         try:
             synced = await self.tree.sync()
             print(f"Synced {len(synced)} commands globally.")
@@ -245,7 +235,7 @@ class WordleBot(commands.Bot):
         if message.author.bot:
             return
 
-        # handle quiz answers (A/B/C/D single word)
+
         await self.handle_quiz_answer(message)
 
         if message.content.strip().lower() == "i miss my wife" and message.author.id == 348734014426841098:
@@ -275,15 +265,15 @@ class WordleBot(commands.Bot):
         if not game or not game.current_question:
             return
 
-        # If this question is already resolved, ignore late answers
+
         if game.question_closed:
             return
 
-        # user must be one of the joined players
+
         if user_id not in game.players:
             return
 
-        # one attempt per question per user
+
         if user_id in game.attempted_this_question:
             return
 
@@ -293,17 +283,17 @@ class WordleBot(commands.Bot):
         if index >= len(q.options):
             return
 
-        # mark that this player has tried
+
         game.attempted_this_question.add(user_id)
 
-        # check correctness
+
         if index == q.correct_index:
-            # guard against race: only FIRST correct answer is processed
+
             if game.question_closed:
                 return
             game.question_closed = True
 
-            # correct → +1 point, show scoreboard, next question
+
             game.scores[user_id] = game.scores.get(user_id, 0) + 1
 
             embed = discord.Embed(
@@ -321,11 +311,11 @@ class WordleBot(commands.Bot):
             )
             await message.channel.send(embed=embed)
 
-            # go to next question or end game (with small delay)
+
             await schedule_next_question_or_end(self, comp_key, message.channel)
 
         else:
-            # wrong → public "your turn is over"
+
             remaining = len(game.players) - len(game.attempted_this_question)
             embed = discord.Embed(
                 title="❌ Wrong",
@@ -337,9 +327,9 @@ class WordleBot(commands.Bot):
             )
             await message.channel.send(embed=embed)
 
-            # if everyone tried and nobody got it → reveal & next
+
             if len(game.attempted_this_question) == len(game.players):
-                # race guard: only one "no one got it" + next-question
+
                 if game.question_closed:
                     return
                 game.question_closed = True
@@ -362,7 +352,6 @@ class WordleBot(commands.Bot):
 
 bot = WordleBot()
 
-# ---------- QUIZ HELPERS ----------
 
 async def send_quiz_question_embed(
     bot: WordleBot,
@@ -370,15 +359,15 @@ async def send_quiz_question_embed(
     game: QuizGame,
     channel: discord.TextChannel,
 ):
-    # if we've already asked all questions, end game
+
     if game.asked_questions >= game.total_questions:
         await end_quiz(bot, comp_key, channel, game)
         return
 
-    # prepare next question
+
     game.current_question = make_quiz_question(game.category_key)
     game.attempted_this_question.clear()
-    game.question_closed = False  # NEW: question is now open
+    game.question_closed = False
     game.asked_questions += 1
     q = game.current_question
 
@@ -399,20 +388,20 @@ async def send_quiz_question_embed(
 
     await channel.send(embed=embed)
 
-    # 60s timeout – if no one gets it right, reveal & next
+
     async def timeout_task():
         await asyncio.sleep(60)
-        # check game still active and question unchanged
+
         stored = bot.quiz_competitive.get(comp_key)
         if not stored or stored is not game:
             return
-        # if already closed by a correct answer or all-wrong, do nothing
+
         if stored.question_closed:
             return
         if stored.current_question is not q:
-            return  # question already moved on
+            return
 
-        stored.question_closed = True  # close the question due to timeout
+        stored.question_closed = True
 
         correct_answer = q.options[q.correct_index]
         timeout_embed = discord.Embed(
@@ -460,10 +449,10 @@ async def schedule_next_question_or_end(
     if not game:
         return
 
-    # No active question during the delay → late answers are ignored
+
     game.current_question = None
 
-    # Decide what message to show
+
     if game.asked_questions >= game.total_questions:
         msg = f"> Final results in {int(delay)} seconds…"
     else:
@@ -494,11 +483,9 @@ async def end_quiz(
         inline=False,
     )
     await channel.send(embed=embed)
-    # remove game
+
     bot.quiz_competitive.pop(comp_key, None)
 
-
-# ---------- CATEGORY SELECT VIEW ----------
 
 class CategorySelect(discord.ui.Select):
     def __init__(self):
@@ -514,7 +501,7 @@ class CategorySelect(discord.ui.Select):
         )
 
     async def callback(self, interaction: discord.Interaction):
-        view: CategorySelectView = self.view  # type: ignore
+        view: CategorySelectView = self.view
         if interaction.user.id != view.owner_id:
             await interaction.response.send_message(
                 "Only the host who used /quiz_start can choose the category.",
@@ -525,7 +512,7 @@ class CategorySelect(discord.ui.Select):
         chosen_key = self.values[0]
         view.chosen_category = chosen_key
 
-        # Switch this message into the lobby view (Join/Start)
+
         comp_key = (view.guild_id, view.channel_id)
         if comp_key in view.bot.quiz_competitive:
             await interaction.response.send_message(
@@ -587,8 +574,6 @@ class CategorySelectView(discord.ui.View):
 
         self.add_item(CategorySelect())
 
-
-# ---------- LOBBY VIEW (JOIN + START) ----------
 
 class QuizLobbyView(discord.ui.View):
     def __init__(
@@ -685,7 +670,7 @@ class QuizLobbyView(discord.ui.View):
             )
             return
 
-        # create game
+
         game = QuizGame(
             channel_id=self.channel_id,
             owner_id=self.owner_id,
@@ -695,7 +680,7 @@ class QuizLobbyView(discord.ui.View):
         )
         self.bot.quiz_competitive[comp_key] = game
 
-        # disable buttons
+
         for child in self.children:
             child.disabled = True
 
@@ -719,8 +704,6 @@ class QuizLobbyView(discord.ui.View):
         if isinstance(channel, discord.TextChannel):
             await send_quiz_question_embed(self.bot, comp_key, game, channel)
 
-
-# ================== WORDLE SLASH COMMANDS ==================
 
 @bot.tree.command(name="wordle_start", description="Start a new Wordle game in this channel.")
 @app_commands.describe(max_guesses="Number of guesses allowed (default 6)")
@@ -958,8 +941,6 @@ async def wordle_scores(interaction: discord.Interaction):
     )
 
 
-# ================== QUIZ SLASH COMMANDS (COMPETITIVE) ==================
-
 @bot.tree.command(name="quiz_start", description="Start a competitive quiz (category + join button).")
 @app_commands.describe(questions="Number of questions to play (default 15)")
 async def quiz_start(interaction: discord.Interaction, questions: int = 15):
@@ -981,7 +962,7 @@ async def quiz_start(interaction: discord.Interaction, questions: int = 15):
         )
         return
 
-    questions = max(1, min(50, questions))  # clamp
+    questions = max(1, min(50, questions))
     owner_id = interaction.user.id
 
     view = CategorySelectView(
@@ -1047,8 +1028,9 @@ async def quiz_scores(interaction: discord.Interaction):
     await interaction.response.send_message(embed=embed)
 
 
-# ================== RUN BOT ==================
+# Start the execution of the Discord bot
 if __name__ == "__main__":
     if not TOKEN:
         raise RuntimeError("Please set your bot token in the .env file as DISCORD_TOKEN.")
     bot.run(TOKEN)
+

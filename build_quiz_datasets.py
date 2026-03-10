@@ -10,14 +10,14 @@ TARGET_PER_CATEGORY = 120
 BATCH_SIZE = 50
 API_URL = "https://opentdb.com/api.php"
 
-# key -> config
+
 CATEGORY_DEFS = {
     "Tech": {
         "name": "Tech",
         "opentdb_categories": [18],
     },
 
-    # You can add more here later
+
 }
 
 def fetch_batch(amount: int, category_id: int):
@@ -51,7 +51,7 @@ def build_category(key: str, cfg: dict):
 
     cat_ids = cfg["opentdb_categories"]
     attempts = 0
-    max_attempts = 60  # safety
+    max_attempts = 60
 
     while len(collected) < target and attempts < max_attempts:
         cat_id = random.choice(cat_ids)
@@ -94,7 +94,7 @@ def main():
         data_list = build_category(key, cfg)
         all_questions.extend(data_list)
 
-    # Build merged "all categories" file
+
     all_path = os.path.join(OUT_DIR, "all.json")
     with open(all_path, "w", encoding="utf-8") as f:
         json.dump(all_questions, f, ensure_ascii=False, indent=2)
@@ -105,3 +105,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
