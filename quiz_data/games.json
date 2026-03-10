@@ -1,0 +1,1652 @@
+[
+  {
+    "question": "In the \"Halo\" franchise, in what country is New Mombasa?",
+    "correct_answer": "Kenya",
+    "incorrect_answers": [
+      "India",
+      "Turkey",
+      "Slovakia"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the subtitle for Gran Turismo 3?",
+    "correct_answer": "A-Spec",
+    "incorrect_answers": [
+      "Championship",
+      "Drive",
+      "Nitro"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"Paper Mario: The Thousand Year Door\", what is Hooktail's weakness?",
+    "correct_answer": "The Sound of Crickets",
+    "incorrect_answers": [
+      "Attacks from Koopas",
+      "The \"Ice Storm\" Item",
+      "The Hammer"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many total monsters appear in Monster Hunter Generations?",
+    "correct_answer": "105",
+    "incorrect_answers": [
+      "100",
+      "98",
+      "73"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who's the creator of Geometry Dash?",
+    "correct_answer": "Robert Topala",
+    "incorrect_answers": [
+      "Scott Cawthon",
+      "Adam Engels",
+      "Andrew Spinks"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What video game company developed the 2004 racing game \"Burnout 3: Takedown\"?",
+    "correct_answer": "Criterion Games",
+    "incorrect_answers": [
+      "EA Black Box",
+      "Codemasters",
+      "Rockstar Games"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many normal endings are there in Cry Of Fear's campaign mode?",
+    "correct_answer": "4",
+    "incorrect_answers": [
+      "5",
+      "3",
+      "6"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who are the two protagonists of the game Yakuza 0?",
+    "correct_answer": "Kazuma Kiryu and Goro Majima",
+    "incorrect_answers": [
+      "Shintaro Kazama and Kazuma Kiryu",
+      "Keiji Shibusawa and Daisaku Kuze",
+      "Akira Nishikiyama and Tetsu Tachibana"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What happened to Half-Life 2 prior to its release, which resulted in Valve starting over the development of the game?",
+    "correct_answer": "The source code got leaked",
+    "incorrect_answers": [
+      "They weren't satisfied with the result",
+      "The story was not good enough",
+      "Way too many bugs to be fixed"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who in this list is one of the co-founders of Valve?",
+    "correct_answer": "Gabe Newell",
+    "incorrect_answers": [
+      "Robin Walker",
+      "Marc Laidlaw",
+      "Ray Ueno"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In which order do you need to hit some Deku Scrubs to open the first boss door in \"Ocarina of Time\"?",
+    "correct_answer": "2, 3, 1",
+    "incorrect_answers": [
+      "1, 2, 3",
+      "1, 3, 2",
+      "2, 1, 3"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which game in the \"Monster Hunter\" series introduced the \"Insect Glaive\" weapon?",
+    "correct_answer": "Monster Hunter 4",
+    "incorrect_answers": [
+      "Monster Hunter Freedom",
+      "Monster Hunter Stories",
+      "Monster Hunter 2"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which country is featured in Ace Combat 5: The Unsung War?",
+    "correct_answer": "Osea",
+    "incorrect_answers": [
+      "Aurelia",
+      "Australia",
+      "Japan"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Call of Duty: United Offensive, what two soldiers share a name of a video game character?",
+    "correct_answer": "Gordon & Freeman",
+    "incorrect_answers": [
+      "Sam & Fisher",
+      "Nathan & Drake",
+      "Dig & Dug"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many unique items does \"Borderlands 2\" claim to have?",
+    "correct_answer": "87 Bazillion ",
+    "incorrect_answers": [
+      "87 Million",
+      "87 Trillion",
+      "87 Gazillion "
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The character Wario was first introduced in which game of the Mario video game franchise?",
+    "correct_answer": "Super Mario Land 2: 6 Golden Coins (1992)",
+    "incorrect_answers": [
+      "Super Mario Bros. 3 (1988)",
+      "Wario Land: Super Mario Land 3 (1994)",
+      "Mario Party (1998)"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is Solid Snake's real name?",
+    "correct_answer": "David",
+    "incorrect_answers": [
+      "Solid Snake",
+      "John",
+      "Huey"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What video game genre were the original Warcraft games?",
+    "correct_answer": "RTS (Real Time Strategy)",
+    "incorrect_answers": [
+      "RPG (Role Playing Game)",
+      "TBS (Turn Based Strategy)",
+      "MMO (Massively Multiplayer Online)"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the world's first video game console?",
+    "correct_answer": "Magnavox Odyssey",
+    "incorrect_answers": [
+      "Coleco Telstar",
+      "Nintendo Color TV Game",
+      "Atari 2600"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the game developer who created \"Call Of Duty: Zombies\"?",
+    "correct_answer": "Treyarch",
+    "incorrect_answers": [
+      "Sledgehammer Games",
+      "Infinity Ward",
+      "Naughty Dog"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is the main villain in Bendy and the ink machine?",
+    "correct_answer": "Bendy",
+    "incorrect_answers": [
+      "Joey Drew",
+      "Alice",
+      "Boris"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who voiced the character Joel in \"The Last of Us\"?",
+    "correct_answer": "Troy Baker",
+    "incorrect_answers": [
+      "Nolan North",
+      "John DiMaggio",
+      "Steve Blum"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "When was the top-down online RPG \"Space Station 13\" released?",
+    "correct_answer": "2003",
+    "incorrect_answers": [
+      "2000",
+      "2010",
+      "2006"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Fallout 4\" which faction is not present in the game?",
+    "correct_answer": "The Enclave",
+    "incorrect_answers": [
+      "The Minutemen",
+      "The Brotherhood of Steel",
+      "The Institute"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The creation of the  Entertainment Software Ratings Board (ESRB) is often associated with Mortal Kombat and what FMV video game?",
+    "correct_answer": "Night Trap",
+    "incorrect_answers": [
+      "Sewer Shark",
+      "The Daedalus Encounter",
+      "Corpse Killer"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the name of Cream the Rabbit's mom in the \"Sonic the Hedgehog\" series?",
+    "correct_answer": "Vanilla",
+    "incorrect_answers": [
+      "Peach",
+      "Strawberry",
+      "Mint"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following is not a character in the Street Fighter series?",
+    "correct_answer": "Mai Shiranui",
+    "incorrect_answers": [
+      "Laura Matsuda",
+      "Sakura Kasugano",
+      "Ibuki"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who is the leader of Team Mystic in Pokémon Go?",
+    "correct_answer": "Blanche",
+    "incorrect_answers": [
+      "Candela",
+      "Spark",
+      "Willow"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the first jedi that Starkiller had to kill in Star Wars: The Force Unleashed?",
+    "correct_answer": "Rahm Kota",
+    "incorrect_answers": [
+      "Ahsoka Tano",
+      "Kazdan Paratus",
+      "Kento Marek"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the Half-Life universe, the Black Mesa Research Facility is located in which US state?",
+    "correct_answer": "New Mexico",
+    "incorrect_answers": [
+      "Nevada",
+      "Arizona",
+      "Wyoming"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Game Boy from the Game Boy series of portable video game consoles was released first?",
+    "correct_answer": "Game Boy Color",
+    "incorrect_answers": [
+      "Game Boy Advance",
+      "Game Boy Micro",
+      "Game Boy Advance SP"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Call Of Duty: Zombies\", completing which map's main easter egg will reward you with the achievement, \"High Maintenance\"?",
+    "correct_answer": "Die Rise",
+    "incorrect_answers": [
+      "Mob Of The Dead",
+      "Origins",
+      "Ascension"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the first \"Call Of Duty: Zombies\" map to be directed by Jason Blundell?",
+    "correct_answer": "Mob Of The Dead",
+    "incorrect_answers": [
+      "Buried",
+      "Origins",
+      "Moon"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of these is NOT a playable character race in the video game \"Starbound\"?",
+    "correct_answer": "Fenerox",
+    "incorrect_answers": [
+      "Floran",
+      "Novakid",
+      "Hylotl"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "When was the game \"Roblox\" released?",
+    "correct_answer": "2006",
+    "incorrect_answers": [
+      "2003",
+      "2002",
+      "2007"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What name does the little headcrab in \"Half Life 2\" have?",
+    "correct_answer": "Lamarr",
+    "incorrect_answers": [
+      "Jumperr",
+      "Drett",
+      "Jerry"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following is NOT an official game in Nintendo's Super Smash Bros. series?",
+    "correct_answer": "Super Smash Bros. Crusade",
+    "incorrect_answers": [
+      "Super Smash Bros. Melee",
+      "Super Smash Bros. Brawl",
+      "Super Smash Bros. for Nintendo 3DS and Wii U"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How do you tame a horse in Minecraft?",
+    "correct_answer": "By continually mounting it",
+    "incorrect_answers": [
+      "By feeding it Wheat",
+      "By feeding it Sugar",
+      "By petting it"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these characters from Final Fantasy VIII primarily spoke in one word sentences?",
+    "correct_answer": "Fujin",
+    "incorrect_answers": [
+      "Raijin",
+      "Seifer",
+      "Zell"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In PROTOTYPE 2, which of the following abilities/weapons is NOT obtained by an Evolved?",
+    "correct_answer": "Tendrils",
+    "incorrect_answers": [
+      "Blade",
+      "Bio-Bomb",
+      "Pack Leader"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which car did not appear in the 2002 Lego Game: Drome Racers?",
+    "correct_answer": "Wasp",
+    "incorrect_answers": [
+      "Raptor",
+      "Hornet",
+      "Behemoth"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Where does \"The Legend of Zelda: Majora's Mask\" take place?",
+    "correct_answer": "Termina",
+    "incorrect_answers": [
+      "Hyrule",
+      "Gysahl",
+      "Besaid"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Super Smash Bros. for Nintendo 3DS and Nintendo Wii U, who was the sixth fighter to be added to the game post-launch?",
+    "correct_answer": "Corrin",
+    "incorrect_answers": [
+      "Cloud",
+      "Bayonnetta",
+      "Ryu"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the only Generation III Pokemon whose name begins with the letter I?",
+    "correct_answer": "Illumise",
+    "incorrect_answers": [
+      "Infernape",
+      "Ivysaur",
+      "Igglybuff"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which one of the following actors did not voice a character in \"Saints Row: The Third\"?",
+    "correct_answer": "Ron Jeremy",
+    "incorrect_answers": [
+      "Sasha Grey",
+      "Burt Reynolds",
+      "Hulk Hogan"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the main currency in Club Penguin?",
+    "correct_answer": "Coins",
+    "incorrect_answers": [
+      "Stamps",
+      "Tickets",
+      "Gems"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"Overwatch,\" what is the hero McCree's full name?",
+    "correct_answer": "Jesse McCree",
+    "incorrect_answers": [
+      "Jack \"McCree\" Morrison",
+      "Gabriel Reyes",
+      "Jamison \"Deadeye\" Fawkes"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What element does the Zinogre use in Monster Hunter?",
+    "correct_answer": "Thunder",
+    "incorrect_answers": [
+      "Ice",
+      "Fire",
+      "Water"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What level do you have to be to get a service medal on CS:GO?",
+    "correct_answer": "40",
+    "incorrect_answers": [
+      "50",
+      "30",
+      "20"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Game Development company made No Man's Sky?",
+    "correct_answer": "Hello Games",
+    "incorrect_answers": [
+      "Dovetail Games",
+      "Valve",
+      "Blizzard Entertainment"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In World of Warcraft, which raid instance features a chess event?",
+    "correct_answer": "Karazhan",
+    "incorrect_answers": [
+      "Zul'Aman",
+      "Blackwing Lair",
+      "Temple of Ahn'Qiraj"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of these characters was NOT planned to be playable for Super Smash Bros. 64?",
+    "correct_answer": "Peach",
+    "incorrect_answers": [
+      "Bowser",
+      "Mewtwo",
+      "King Dedede"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "When was Chapter 1 of the Source Engine mod \"Underhell\" released?",
+    "correct_answer": "September 1st, 2013",
+    "incorrect_answers": [
+      "March 3rd, 2011",
+      "September 12th, 2013",
+      "October 2nd, 2012"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which psychopath(s) in Dead Rising 1 gave you the small chainsaw?",
+    "correct_answer": "Adam the Clown",
+    "incorrect_answers": [
+      "Cliff Hudson",
+      "The convicts",
+      "Larry the butcher"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Terraria, which debuff does the ankh charm not provide immunity to?",
+    "correct_answer": "Venom",
+    "incorrect_answers": [
+      "Cursed",
+      "Bleeding",
+      "Slow"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Marvel vs Capcom 2: New age of Heroes was released in what year?",
+    "correct_answer": "2000",
+    "incorrect_answers": [
+      "2001",
+      "2003",
+      "1998"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the \"Call Of Duty: Zombies\" map \"Moon\", there is a secondary called the QED. What does QED stand for?",
+    "correct_answer": "Quantum Entanglement Device",
+    "incorrect_answers": [
+      "Quad Ectoplasmic Driver",
+      "Question Every Dog",
+      "Quality Edward Device"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the popular MOBA League of Legends, which of the following champions is nicknamed \"the Virtuoso\"?",
+    "correct_answer": "Jhin",
+    "incorrect_answers": [
+      "Kayle",
+      "Ezreal",
+      "Camille"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the Halo series, which era of SPARTAN is Master Chief? ",
+    "correct_answer": "SPARTAN-II",
+    "incorrect_answers": [
+      "SPARTAN-I",
+      "SPARTAN-III",
+      "SPARTAN-IV"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "When was \"System Shock\" released?",
+    "correct_answer": "1994",
+    "incorrect_answers": [
+      "1995",
+      "2000",
+      "1998"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Kirby game first introduced Copy Abilities?",
+    "correct_answer": "Kirby's Adventure",
+    "incorrect_answers": [
+      "Kirby Super Star",
+      "Kirby's Dream Land 2",
+      "Kirby's Dream Land"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these weapon classes DO NOT appear in the first Monster Hunter game?",
+    "correct_answer": "Bow ",
+    "incorrect_answers": [
+      "Hammer",
+      "Heavy Bowgun",
+      "Light Bowgun"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of these \"Worms\" games featured 3D gameplay?",
+    "correct_answer": "Worms 4: Mayhem",
+    "incorrect_answers": [
+      "Worms W.M.D",
+      "Worms Reloaded",
+      "Worms: Open Warfare 2"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the fighting game \"Skullgirls,\" which character utilizes a folding chair called the \"Hurting\" as a weapon?",
+    "correct_answer": "Beowulf",
+    "incorrect_answers": [
+      "Big Band",
+      "Squigly",
+      "Cerebella"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these roles in Town of Salem is mafia?",
+    "correct_answer": "Disguiser",
+    "incorrect_answers": [
+      "Escort",
+      "Lookout",
+      "Transporter"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Sonic the Hedgehog game was originally supposed to be packaged with Sonic 3, but was cut in half due to time constraints?",
+    "correct_answer": "Sonic & Knuckles",
+    "incorrect_answers": [
+      "Sonic 2",
+      "Sonic CD",
+      "Sonic 3D Blast"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name the location-based augmented reality game developed by Niantic before Pokémon GO?",
+    "correct_answer": "Ingress",
+    "incorrect_answers": [
+      "Aggress",
+      "Regress",
+      "Digress"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which Super Mario video game when they introduce Bowser Jr. for the first time?",
+    "correct_answer": "Super Mario Sunshine",
+    "incorrect_answers": [
+      "Mario Party series",
+      "Super Mario Galaxy",
+      "Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the real name of the Scout in \"Team Fortress 2\"?",
+    "correct_answer": "Jeremy",
+    "incorrect_answers": [
+      "Lance",
+      "Walter",
+      "John"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the game \"Dead By Daylight,\" which character starts with the perk \"Bond\".",
+    "correct_answer": "Dwight Fairfield",
+    "incorrect_answers": [
+      "Claudette Morell",
+      "Meg Thomas",
+      "Jake Park"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who is able to grab the survivors with his tongue in Left 4 Dead?",
+    "correct_answer": "Smoker",
+    "incorrect_answers": [
+      "Jockey",
+      "Hunter",
+      "Boomer"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the first weapon you acquire in Half-Life?",
+    "correct_answer": "A crowbar",
+    "incorrect_answers": [
+      "A pistol",
+      "The H.E.V suit",
+      "Your fists"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Animal Crossing, who is the manager of the town shop?",
+    "correct_answer": "Tom Nook",
+    "incorrect_answers": [
+      "Mr. Resetti",
+      "Gracie",
+      "K.K. Slider"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Need For Speed: Most Wanted (2005), how many people are there to defeat on the blacklist?",
+    "correct_answer": "15",
+    "incorrect_answers": [
+      "5",
+      "10",
+      "20"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In World of Warcraft's Mists of Pandaria expansion, What was the level cap?",
+    "correct_answer": "90",
+    "incorrect_answers": [
+      "85",
+      "80",
+      "75"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Portal, what color is the Morality Core?",
+    "correct_answer": "Purple",
+    "incorrect_answers": [
+      "Red",
+      "Yellow",
+      "Blue"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who is the founder of Team Fortress 2's fictional company \"Mann Co\"?",
+    "correct_answer": "Zepheniah Mann",
+    "incorrect_answers": [
+      "Cave Johnson",
+      "Wallace Breem",
+      "Saxton Hale"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What device allows Tracer to manipulate her own time in the game \"Overwatch\"?",
+    "correct_answer": "Chronal Accelerator",
+    "incorrect_answers": [
+      "B.L.I.N.K",
+      "Spacial Displacement Manipulator",
+      "TMD (Time Manipulation Device)"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In \"World of Warcraft,\" what dragon appears in the human guise of Lord Victor Nefarius?",
+    "correct_answer": "Nefarian",
+    "incorrect_answers": [
+      "Nefarius",
+      "Neltharion",
+      "Nefaran"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many flagship monsters appear in Monster Hunter Gernerations?",
+    "correct_answer": "4",
+    "incorrect_answers": [
+      "1",
+      "2",
+      "3"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Yo! Noid 2,\" The Noid can perform what special move?",
+    "correct_answer": "Dab",
+    "incorrect_answers": [
+      "Pizza Throw",
+      "Dodge Roll",
+      "Spin Dash"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the video game \"League of Legends\" which character is known as \"The Sinister Blade\"?",
+    "correct_answer": "Katarina",
+    "incorrect_answers": [
+      "Shaco",
+      "Akali",
+      "Zed"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many metal bars does it take to smith a platebody in the MMO \"RuneScape\"?",
+    "correct_answer": "5 bars",
+    "incorrect_answers": [
+      "3 bars",
+      "2 bars",
+      "10 bars"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following is NOT a summon in the game \"South Park: The Stick of Truth\"?",
+    "correct_answer": "Towelie",
+    "incorrect_answers": [
+      "Jesus",
+      "Mr. Hankey",
+      "Mr. Slave"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Greek letter represents the \"Half-Life\" logo?",
+    "correct_answer": "Lambda",
+    "incorrect_answers": [
+      "Omega",
+      "Alpha",
+      "Sigma"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which character from the Mega Man series made a small cameo on Volt Catfish's introduction scene in CD versions of Mega Man X3?",
+    "correct_answer": "Auto",
+    "incorrect_answers": [
+      "Eddie",
+      "Tango",
+      "Rush"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is the name of the world that the MMO \"RuneScape\" takes place in?",
+    "correct_answer": "Gielinor",
+    "incorrect_answers": [
+      "Glindor",
+      "Azeroth",
+      "Zaros"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Before it's redesign of the company logo in the year 2000, which 3D shape is NOT represented in the Electronic Arts logo?",
+    "correct_answer": "Cylinder",
+    "incorrect_answers": [
+      "Pyramid",
+      "Cube",
+      "Sphere"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of the following was a map that was in Team Fortress 2 at launch?",
+    "correct_answer": "Gravel Pit",
+    "incorrect_answers": [
+      "Hoodoo",
+      "Gold Rush",
+      "Upward"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these stages is not playable in \"Super Smash Bros. for Wii U\"?",
+    "correct_answer": "Fountain of Dreams",
+    "incorrect_answers": [
+      "Bridge of Eldin",
+      "75m",
+      "Miiverse"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of these is NOT a possible drink to be made in the game \"VA-11 HALL-A: Cyberpunk Bartender Action\"?",
+    "correct_answer": "Sour Appletini",
+    "incorrect_answers": [
+      "Fringe Weaver",
+      "Piano Man",
+      "Bad Touch"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the Pokémon series, which type is Sudowoodo, the Imitation Pokémon?",
+    "correct_answer": "Rock",
+    "incorrect_answers": [
+      "Grass",
+      "Bug",
+      "Ground"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who is the main character in most of the games of the YS series?",
+    "correct_answer": "Adol Christin ",
+    "incorrect_answers": [
+      "Character doesn't have a name",
+      "Estelle Bright",
+      "Roger Wilco"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Rocket League is a game which features..",
+    "correct_answer": "Cars",
+    "incorrect_answers": [
+      "Helicopters",
+      "Planes",
+      "Submarines"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Resident Evil 2\", which virus was William Birkin mutated by?",
+    "correct_answer": "G-Virus",
+    "incorrect_answers": [
+      "T-Virus",
+      "C-Virus",
+      "E-Virus"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following characters is NOT a female marriage candidate in the game Stardew Valley?",
+    "correct_answer": "Caroline",
+    "incorrect_answers": [
+      "Abigail",
+      "Haley",
+      "Leah"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What are the names of the Ice Climbers in the video game Ice Climber?",
+    "correct_answer": "Popo and Nana",
+    "incorrect_answers": [
+      "Popo and Nina",
+      "Papi and Nana",
+      "Papi and Nina"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which character in Undertale tells you that you're \"gonna have a bad time\"?",
+    "correct_answer": "Sans",
+    "incorrect_answers": [
+      "Undyne",
+      "Asgore",
+      "Asriel Dreemurr"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these is NOT the name of a rival gang in the video game Saint's Row 2?",
+    "correct_answer": "The Zin Empire",
+    "incorrect_answers": [
+      "The Brotherhood",
+      "The Ronin",
+      "The Sons of Samedi"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these is the only fighter in the game \"Super Smash Bros. Melee\" capable of dealing damage with their taunt animation?",
+    "correct_answer": "Luigi",
+    "incorrect_answers": [
+      "Mr. Game & Watch",
+      "Jigglypuff",
+      "Pichu"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which \"Call Of Duty: Zombies\" map introduced the \"Staffs Of The Ancients\"?",
+    "correct_answer": "Origins",
+    "incorrect_answers": [
+      "Shangri-La",
+      "Revelations",
+      "Nuketown"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the game \"DELTARUNE\", what is Ralsei's special ability?",
+    "correct_answer": "Pacify",
+    "incorrect_answers": [
+      "Persuade",
+      "Eliminate",
+      "Hug"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which team won the \"Tom Clancy's Rainbow Six Siege\" Invitational Event February 2017 in the PC Category?",
+    "correct_answer": "Continuum",
+    "incorrect_answers": [
+      "GIFU",
+      "Santos Dexterity",
+      "eRa Eternity"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the game \"Overwatch,\" which quote does the hero \"McCree\" NOT say upon using his flashbang ability?",
+    "correct_answer": "\"You done?\"",
+    "incorrect_answers": [
+      "\"Whoa there.\"",
+      "\"Hold up now.\"",
+      "\"Don't move.\""
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the original DOOM (1993) which of the following is NOT a cheat code?",
+    "correct_answer": "IDCLIP",
+    "incorrect_answers": [
+      "IDFA",
+      "IDDQD",
+      "IDSPISPOPD"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In which year did the orignal Sims game release?",
+    "correct_answer": "2000",
+    "incorrect_answers": [
+      "2001",
+      "1999",
+      "1998"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the game The World Ends With You, all of these characters act as a game partner with Neku for a week except:",
+    "correct_answer": "Rhyme",
+    "incorrect_answers": [
+      "Shiki",
+      "Joshua",
+      "Beat"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "How many permanent companions are there in the base game version of Fallout: New Vegas?",
+    "correct_answer": "8",
+    "incorrect_answers": [
+      "7",
+      "9",
+      "6"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which student in Yandere Simulator is known for asking irritating and stupid questions?",
+    "correct_answer": "Midori Gurin",
+    "incorrect_answers": [
+      "Kokona Hruka",
+      "Oka Ruto",
+      "Pipi Osu"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the first level in \"Call of Duty: World at War\"?",
+    "correct_answer": "Semper Fi",
+    "incorrect_answers": [
+      "Ring of Steel",
+      "Vendetta",
+      "Eviction"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Terraria, which of the following items does the Martian Saucer mini-boss NOT drop?",
+    "correct_answer": "Drill Containment Unit",
+    "incorrect_answers": [
+      "Anti-Gravity Hook",
+      "Influx Waver",
+      "Cosmic Car Key"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the first boss the player encounters in the 2017 game, \"Little Nightmares\"?",
+    "correct_answer": "The Janitor",
+    "incorrect_answers": [
+      "The Warden",
+      "The Caretaker",
+      "The Overseer"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Fallout 4, which type of power armor is first encountered in the early mission \"When Freedom Calls\" in a crashed Vertibird?",
+    "correct_answer": "T-45",
+    "incorrect_answers": [
+      "T-51",
+      "T-60",
+      "X-01"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In Left 4 Dead, what is the name of the Special Infected that is unplayable in Versus mode?",
+    "correct_answer": "The Witch",
+    "incorrect_answers": [
+      "The Tank",
+      "The Smoker",
+      "The Spitter"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the \"Worms\" series of video games, which of these weapons is affected by wind?",
+    "correct_answer": "Bazooka",
+    "incorrect_answers": [
+      "Grenade",
+      "Air Strike",
+      "Mortar"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Undertale, how much do Spider Donuts cost in Hotland?",
+    "correct_answer": "9999G",
+    "incorrect_answers": [
+      "7G",
+      "40G",
+      "12G"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The walls of the Goldenrod City Gym in \"Pokémon Gold and Silver\" are arranged in the shape of which Pokémon?",
+    "correct_answer": "Clefairy",
+    "incorrect_answers": [
+      "Bulbasaur",
+      "Pikachu",
+      "Pidgey"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What American city was featured in the 1999 PC game Midtown Madness?",
+    "correct_answer": "Chicago",
+    "incorrect_answers": [
+      "Washington D.C.",
+      "San Francisco",
+      "New York City"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What animal is on Link's pajamas in The Legend of Zelda: The Wind Waker?",
+    "correct_answer": "Crawfish",
+    "incorrect_answers": [
+      "Lobster",
+      "Salmon",
+      "Swordfish"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In \"Call Of Duty: Zombies\", what is the name of Samantha Maxis' dog?",
+    "correct_answer": "Fluffy",
+    "incorrect_answers": [
+      "Baxter",
+      "Fido",
+      "Henry"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The Touhou Project series of games is often associated with which genre?",
+    "correct_answer": "Shoot 'em up",
+    "incorrect_answers": [
+      "Strategy",
+      "FPS",
+      "Casual"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What do the video games No Man’s Sky and Mighty No. 9 have in common?",
+    "correct_answer": "Both were announced in 2013.",
+    "incorrect_answers": [
+      "Both were crowdfunded.",
+      "Both were developed by indie studios.",
+      "Both were released for the PlayStation 3."
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many classes are there in Team Fortress 2?",
+    "correct_answer": "9",
+    "incorrect_answers": [
+      "10",
+      "8",
+      "7"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is not a playable race in \"Final Fantasy XIV: A Realm Reborn\"?",
+    "correct_answer": "Hume",
+    "incorrect_answers": [
+      "Miqo'te",
+      "Lalafell",
+      "Roegadyn"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What video game sparked controversy because of its hidden \"Hot Coffee\" minigame?",
+    "correct_answer": "Grand Theft Auto: San Andreas",
+    "incorrect_answers": [
+      "Grand Theft Auto: Vice City",
+      "Hitman: Blood Money",
+      "Cooking Mama"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The creator of the Touhou Project series is:",
+    "correct_answer": "ZUN",
+    "incorrect_answers": [
+      "SUN",
+      "RUN",
+      "PUN"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What major event caused the events of Half-Life 1?",
+    "correct_answer": "The Resonance Cascade ",
+    "incorrect_answers": [
+      "The Blue Shift",
+      "The Seven Hour War",
+      "The Narbacular Drop"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The rights to the \"Rayman\" series are owned by which company?",
+    "correct_answer": "Ubisoft",
+    "incorrect_answers": [
+      "Nintendo",
+      "EA",
+      "Sony"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of these characters was almost added into Super Smash Bros. Melee, but not included as the game was too far in development?",
+    "correct_answer": "Solid Snake",
+    "incorrect_answers": [
+      "Pit",
+      "Meta Knight",
+      "R.O.B."
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the only female \"Original Four\" Kerbal in Kerbal Space Program?",
+    "correct_answer": "Valentina Kerman",
+    "incorrect_answers": [
+      "Emiko Kerman",
+      "Samantha Kerman",
+      "Catmund Kerman"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What animal is featured in \"Bloons TD Battles\"?",
+    "correct_answer": "Monkeys",
+    "incorrect_answers": [
+      "Alligators",
+      "Pigeons",
+      "Lizards"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the last name of the primary female protagonist of Final Fantasy VIII?",
+    "correct_answer": "Heartilly",
+    "incorrect_answers": [
+      "Loire",
+      "Almasy",
+      "Trepe"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Gordon Freeman is said to have burnt and destroyed what food in the break room microwave?",
+    "correct_answer": "Casserole",
+    "incorrect_answers": [
+      "Sub Sandwich",
+      "Chicken Soup",
+      "Pepperoni Pizza"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which puzzle game was designed by a Russian programmer, featuring Russian buildings and music?",
+    "correct_answer": "Tetris",
+    "incorrect_answers": [
+      "Jenga",
+      "Boulder Dash",
+      "Puzzled"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was Frank West's job in \"Dead Rising\"?",
+    "correct_answer": "Photojournalist",
+    "incorrect_answers": [
+      "Janitor",
+      "Chef",
+      "Taxi Driver"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the mascot of SEGA before \"Sonic the Hedgehog\"?",
+    "correct_answer": "Alex Kidd",
+    "incorrect_answers": [
+      "Opa Opa",
+      "NiGHTS",
+      "Ristar"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following games has the most playable characters?",
+    "correct_answer": "Timesplitters: Future Perfect",
+    "incorrect_answers": [
+      "Mortal Kombat: Armageddon",
+      "Marvel Vs. Capcom 2",
+      "Dragon Ball Z: Budokai Tenkaichi 3"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the video game \"Postal 2\", what is the name of Postal Dude's dog?",
+    "correct_answer": "Champ",
+    "incorrect_answers": [
+      "Snoopy",
+      "Krotchy",
+      "Duke"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which is the protagonist of Bioshock Infinite?",
+    "correct_answer": "Booker DeWitt",
+    "incorrect_answers": [
+      "Zachary Comstock",
+      "Arthas Menethil",
+      "Herbie Hancock"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"Kingdom Hearts\", what mission are Donald and Goofy assigned by King Mickey?",
+    "correct_answer": "To find the Key bearer and stick with him!",
+    "incorrect_answers": [
+      "To find the Key bearer and steal the key!",
+      "To find the Key bearer and report back!",
+      "To find the Key bearer and kill him!"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of these is not one of Dracula's relics found in the video game \"Castlevania II: Simon's Quest\"?",
+    "correct_answer": "The Tooth",
+    "incorrect_answers": [
+      "The Nail",
+      "The Eyeball",
+      "The Rib Bone"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the game \"Subnautica\", which feature was removed due to performance issues in 2016?",
+    "correct_answer": "Terraforming",
+    "incorrect_answers": [
+      "Building",
+      "Crafting",
+      "Multiplayer"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which town was Seamus \"Sledge\" Cowden from \"Tom Clancy's Rainbow Six Siege\" born in?",
+    "correct_answer": "John O'Groats",
+    "incorrect_answers": [
+      "Brawl",
+      "Kearvaig",
+      "Talmine"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The original mascot of the popular Nintendo game, \"Splatoon\" was going to be...",
+    "correct_answer": "Mario",
+    "incorrect_answers": [
+      "Inklings",
+      "Octolings",
+      "Zelda"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the protagonist's title given by the demons in DOOM (2016)?",
+    "correct_answer": "Doom Slayer",
+    "incorrect_answers": [
+      "Doom Guy",
+      "Doom Marine",
+      "Doom Reaper"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"The Legend of Zelda: Ocarina of Time,\" what is the maximum amount of rupees that Link can carry?",
+    "correct_answer": "500",
+    "incorrect_answers": [
+      "999",
+      "1000",
+      "5000"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the original release date of Grand Theft Auto V?",
+    "correct_answer": "September 17, 2013",
+    "incorrect_answers": [
+      "August 17, 2013",
+      "April 14, 2015",
+      "November 18, 2014"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "The default playermodel of Garry's Mod is this Half Life 2 character.",
+    "correct_answer": "Isaac Kleiner",
+    "incorrect_answers": [
+      "G-Man",
+      "Alyx Vance",
+      "Gordon Freeman"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which is not a playable character in the 2005 video game Killer7?",
+    "correct_answer": "Frank Smith",
+    "incorrect_answers": [
+      "Mask de Smith",
+      "Dan Smith",
+      "Coyote Smith"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who is the leader of the Brotherhood of Nod in the Command and Conquer series?",
+    "correct_answer": "Kane",
+    "incorrect_answers": [
+      "Joseph Stalin",
+      "CABAL",
+      "Yuri"
+    ],
+    "category": "Entertainment: Video Games",
+    "difficulty": "easy"
+  }
+]

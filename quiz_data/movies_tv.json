@@ -1,0 +1,1652 @@
+[
+  {
+    "question": "In Game of Thrones, what is Littlefinger's real name?",
+    "correct_answer": "Petyr Baelish",
+    "incorrect_answers": [
+      "Podrick Payne",
+      "Lancel Lannister",
+      "Torrhen Karstark"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the real name of the famous spanish humorist, El Risitas?",
+    "correct_answer": "Juan Joya Borga",
+    "incorrect_answers": [
+      "Gabriel Garcia Marquez",
+      "Jesus Quintero",
+      "Ernesto Guevara"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The theme for the popular science fiction series \"Doctor Who\" was composed by who?",
+    "correct_answer": "Ron Grainer",
+    "incorrect_answers": [
+      "Murray Gold",
+      "Delia Derbyshire",
+      "Peter Howell"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who won the 10th season of Big Brother in the United States?",
+    "correct_answer": "Dan Gheesling",
+    "incorrect_answers": [
+      "Adam Jasinski",
+      "Hayden Moss",
+      "Dick Donato"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the show 'Doctor Who', what is the name of the time-capsule model stolen by 'the Doctor'?",
+    "correct_answer": "TT Type 40, Mark 3 (TARDIS)",
+    "incorrect_answers": [
+      "TT Type 1, Mark 3 (TARDIS)",
+      "TT Type 40, Mark 5 (TARDIS)",
+      "TT Type 1, Mark 5 (TARDIS)"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+    "correct_answer": "Sabrina",
+    "incorrect_answers": [
+      "Hermione",
+      "Dorothy",
+      "Dahlia"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tōta?\"",
+    "correct_answer": "Particle Style",
+    "incorrect_answers": [
+      "Any Doujutsu",
+      "Shadow Style",
+      "Ice Style"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the title of The Allman Brothers Band instrumental used as the theme to the BBC motoring show, 'Top Gear'?",
+    "correct_answer": "Jessica",
+    "incorrect_answers": [
+      "Angela",
+      "Erica",
+      "Sandra"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"Rick And Morty\", who shot \"Mr. Poopybutthole\" in the episode \"Total Rickall\"?",
+    "correct_answer": "Beth",
+    "incorrect_answers": [
+      "Rick",
+      "Jerry",
+      "Morty"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the Doctor Who universe, how many times can a time lord normally regenerate?",
+    "correct_answer": "12",
+    "incorrect_answers": [
+      "11",
+      "13",
+      "15"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the winner of the 2016 WWE Royal Rumble?",
+    "correct_answer": "Triple H",
+    "incorrect_answers": [
+      "Roman Reigns",
+      "AJ Styles",
+      "Dean Ambrose"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which actor portrays \"Walter White\" in the series \"Breaking Bad\"?",
+    "correct_answer": " Bryan Cranston",
+    "incorrect_answers": [
+      "Andrew Lincoln",
+      "Aaron Paul",
+      "RJ Mitte"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which actor from The Young Ones also played Lord Flashheart in one episode of Blackadder II?",
+    "correct_answer": "Rik Mayall",
+    "incorrect_answers": [
+      "Adrian Edmondson",
+      "Nigel Planer",
+      "Christopher Ryan"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
+    "correct_answer": "Eggo Waffles",
+    "incorrect_answers": [
+      "Toast",
+      "Captain Crunch",
+      "Bacon and Eggs"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Baron Silas Greenback is the arch nemesis of which cartoon hero?",
+    "correct_answer": "Danger Mouse",
+    "incorrect_answers": [
+      "Bananaman",
+      "SuperTed",
+      "Captain Star"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"Spongebob Squarepants,\" what is Mr. Krabs' full name?",
+    "correct_answer": "Eugene H. Krabs",
+    "incorrect_answers": [
+      "Eugene G. Krabs",
+      "Eugene J. Krabs",
+      "Eugene D. Krabs"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the name of the police officer in the cartoon \"Top Cat\"?",
+    "correct_answer": "Dibble",
+    "incorrect_answers": [
+      "Barbrady",
+      "Mahoney",
+      "Murphy"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the date of original airing of the pilot episode of My Little Pony: Friendship is Magic?",
+    "correct_answer": "October 10th, 2010",
+    "incorrect_answers": [
+      "November 6th, 2010",
+      "April 14th, 1984",
+      "May 18th, 2015"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In which British seaside town was the BBC sitcom \"Fawlty Towers\" set?",
+    "correct_answer": "Torquay",
+    "incorrect_answers": [
+      "Blackpool",
+      "Bournemouth",
+      "Great Yarmouth"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the inspector in the series \"On the Buses\"?",
+    "correct_answer": "Blakey",
+    "incorrect_answers": [
+      "Harper",
+      "Naily",
+      "Gally"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What's Dr. Doofenshmirtz first name?",
+    "correct_answer": "Heinz",
+    "incorrect_answers": [
+      "Hans",
+      "Hank",
+      "Heidi"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the show \"Dragonball Z\", what is the name of Cell's most powerful attack?",
+    "correct_answer": "Solar Kamehameha",
+    "incorrect_answers": [
+      "Super Kamehameha",
+      "Cell Kamehameha",
+      "Android Kamehameha"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these Nickelodeon game shows aired first?",
+    "correct_answer": "Double Dare",
+    "incorrect_answers": [
+      "Nick Arcade",
+      "Finders Keepers",
+      "Nickelodeon Guts"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the TV Show \"Donkey Kong Country\", which episode did the song \"Eddie, Let Me Go Back To My Home\" play in?",
+    "correct_answer": "It's a Wonderful Life",
+    "incorrect_answers": [
+      "Message In A Bottle Show",
+      "To The Moon Baboon",
+      "Ape-Nesia"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In \"The Big Bang Theory\", what is Howard Wolowitz's nickname in World of Warcraft?",
+    "correct_answer": "Wolowizard",
+    "incorrect_answers": [
+      "Sheldor",
+      "Rajesh",
+      "Priya"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following figures did NOT have a cameo on \"The Drew Carey Show\" (1995-2004)?",
+    "correct_answer": "Bill Cosby",
+    "incorrect_answers": [
+      "Donald Trump",
+      "\"Weird Al\" Yankovic",
+      "Daffy Duck"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following awards do Matt Stone and Trey Parker NOT have?",
+    "correct_answer": "Oscar",
+    "incorrect_answers": [
+      "Emmy",
+      "Tony",
+      "Grammy"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of the following Autobot names in Michael Bay's movies was NOT a name for a Transformer in the original 1980's cartoon?",
+    "correct_answer": "Mudflap",
+    "incorrect_answers": [
+      "Skids",
+      "Sideswipe",
+      "Ratchet"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which former Coronation Street actress was once a hostess on the British Game Show \"Double Your Money\"?",
+    "correct_answer": "Amanda Barrie",
+    "incorrect_answers": [
+      "Sue Nicholls",
+      "Violet Carson",
+      "Jean Alexander"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?",
+    "correct_answer": "Tina Fey",
+    "incorrect_answers": [
+      "Mikey Day",
+      "Kate McKinnon",
+      "Sasheer Zamata"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following actors portrayed the Ninth Doctor in the British television show \"Doctor Who\"?",
+    "correct_answer": "Christopher Eccleston",
+    "incorrect_answers": [
+      "David Tennant",
+      "Matt Smith",
+      "Tom Baker"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which country does the YouTuber \"SinowBeats\" originate from?",
+    "correct_answer": "Scotland",
+    "incorrect_answers": [
+      "England",
+      "Sweden",
+      "Germany"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+    "correct_answer": "Radar",
+    "incorrect_answers": [
+      "Hawkeye",
+      "Hot Lips",
+      "Trapper"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "How many seasons did \"Stargate SG-1\" have?",
+    "correct_answer": "10",
+    "incorrect_answers": [
+      "3",
+      "7",
+      "12"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+    "correct_answer": "Spot",
+    "incorrect_answers": [
+      "Mittens",
+      "Tom",
+      "Kitty"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the \"Flash\" and \"Arrow\" spinoff featuring a team of characters that have appeared on both shows?",
+    "correct_answer": "Legends of Tomorrow",
+    "incorrect_answers": [
+      "Heroes of Tomorrow",
+      "The Justice Society of America",
+      "The Justice Society"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "From what show is the character \"James Doakes\"? ",
+    "correct_answer": "Dexter",
+    "incorrect_answers": [
+      "Marvel's Daredevil",
+      "Boardwalk Empire",
+      "The Walking Dead"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+    "correct_answer": "Screech",
+    "incorrect_answers": [
+      "Zack",
+      "Mr. Belding",
+      "A.C. Slater"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Alan Reed is known for providing the voice of which character?",
+    "correct_answer": "Fred Flintstone",
+    "incorrect_answers": [
+      "Bugs Bunny",
+      "Fangface",
+      "G.I. Joe"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which show is known for the songs \"You are a Pirate\", \"Cooking by the Book\" and \"We Are Number One\"?",
+    "correct_answer": "LazyTown",
+    "incorrect_answers": [
+      "Sofia the First",
+      "DuckTales",
+      "Tom and Jerry"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Donkey Kong Country\", why does Donkey Kong want to know the secret of the crystal coconut?",
+    "correct_answer": "He's the big kahuna.",
+    "incorrect_answers": [
+      "To find out where all the bananas are.",
+      "Because Diddy Kong forced him.",
+      "He wants to punish brutes."
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who composed the theme song for The Simpsons?",
+    "correct_answer": "Danny Elfman",
+    "incorrect_answers": [
+      "John Williams",
+      "Hans Zimmer",
+      "Ennio Morricone"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"Star Trek\", who was the founder of the Klingon Empire and its philosophy?",
+    "correct_answer": "Kahless the Unforgettable",
+    "incorrect_answers": [
+      "Lady Lukara of the Great Hall",
+      "Molor the Unforgiving",
+      "Dahar Master Kor"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who co-founded the YouTube Let's Play channel \"Game Grumps\" alongside Newgrounds animator Egoraptor?",
+    "correct_answer": "JonTron",
+    "incorrect_answers": [
+      "Pewdiepie",
+      "Tobuscus",
+      "Markiplier"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+    "correct_answer": "Program And Control Man",
+    "incorrect_answers": [
+      "Postgraduate Aplications Centre Man",
+      "Political Action Committee Man",
+      "Physics & Astronomy Classification Man"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was Firestorm's rival during the original run of UK Robot Wars?",
+    "correct_answer": "Panic Attack",
+    "incorrect_answers": [
+      "Razer",
+      "Chaos 2",
+      "Hypno Disc"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the winner of \"Big Brother\" Season 10?",
+    "correct_answer": "Dan Gheesling",
+    "incorrect_answers": [
+      "Bryce Kranyik",
+      "Ryan Sutfin",
+      "Chris Mundorf"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
+    "correct_answer": "2",
+    "incorrect_answers": [
+      "10",
+      "5",
+      "3"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who won Big Brother 2014 UK?",
+    "correct_answer": "Helen Wood",
+    "incorrect_answers": [
+      "Christopher Hall",
+      "Pauline Bennett",
+      "Pavandeep \"Pav\" Paul"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the main character in \"The Flash\" TV series?",
+    "correct_answer": "Barry Allen",
+    "incorrect_answers": [
+      "Oliver Queen",
+      "Bart Allen",
+      "Bruce Wayne"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the assassin in the first \"Hellboy\" movie?",
+    "correct_answer": "Karl Ruprecht Kroenen",
+    "incorrect_answers": [
+      "Klaus Werner von Krupt",
+      "Grigori Efimovich Rasputin",
+      "Ilsa Haupstein"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the first movie to ever use a Wilhelm Scream?",
+    "correct_answer": "Distant Drums",
+    "incorrect_answers": [
+      "Treasure of the Sierra Madre",
+      "The Charge at Feather River",
+      "Indiana Jones"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In Big Hero 6, what were Baymax's motions modeled after?",
+    "correct_answer": "Baby penguins",
+    "incorrect_answers": [
+      "Baby monkeys",
+      "Baby ostriches",
+      "Baby bears"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Velma Kelly and Roxie Hart are the protagonists of which Oscar winning movie?",
+    "correct_answer": "Chicago",
+    "incorrect_answers": [
+      "Dreamgirls",
+      "Cabaret",
+      "All That Jazz"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the 2012 film, \"The Lorax\", who is the antagonist?",
+    "correct_answer": "Aloysius O'Hare",
+    "incorrect_answers": [
+      "Ted Wiggins",
+      "The Once-Ler",
+      "Grammy Norma"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the title of the first Bond movie, released in 1962?",
+    "correct_answer": "Dr. No",
+    "incorrect_answers": [
+      "From Russia with Love",
+      "Goldfinger",
+      "Thunderball"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the robot in the 1951 science fiction film classic 'The Day the Earth Stood Still'?",
+    "correct_answer": "Gort",
+    "incorrect_answers": [
+      "Robby",
+      "Colossus",
+      "Box"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which one of these action movies are shot entirely in one take?",
+    "correct_answer": "Victoria",
+    "incorrect_answers": [
+      "Ip Man 2",
+      "The Bourne Legacy",
+      "Léon: The Professional"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the island that \"Jurassic Park\" is built on?",
+    "correct_answer": "Isla Nublar",
+    "incorrect_answers": [
+      "Isla Sorna",
+      "Isla Muerta",
+      "Isla Pena"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What type of cheese, loved by Wallace and Gromit, had it's sale prices rise after their successful short films?",
+    "correct_answer": "Wensleydale",
+    "incorrect_answers": [
+      "Cheddar",
+      "Moon Cheese",
+      "Edam"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+    "correct_answer": "Alan Alda",
+    "incorrect_answers": [
+      "Eddie Murphy",
+      "Alec Baldwin",
+      "Kevin Nealon"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+    "correct_answer": "Thinking Machines CM-5",
+    "incorrect_answers": [
+      "Cray X-MP",
+      "Cray XK7",
+      "IBM Blue Gene/Q"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+    "correct_answer": "John Travolta",
+    "incorrect_answers": [
+      "Christoph Waltz",
+      "Harvey Keitel",
+      "Samuel L. Jackson"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What did Alfred Hitchcock use as blood in the film \"Psycho\"? ",
+    "correct_answer": "Chocolate syrup",
+    "incorrect_answers": [
+      "Ketchup",
+      "Red food coloring",
+      "Maple syrup"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who provided a majority of the songs and lyrics for \"Spirit: Stallion of the Cimarron\"?",
+    "correct_answer": "Bryan Adams",
+    "incorrect_answers": [
+      "Smash Mouth",
+      "Oasis",
+      "Air Supply"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Before \"Jurassic Park III\" was finalized and the Spinosaurus was chosen, which dinosaur was going to be the star?",
+    "correct_answer": "Baryonyx",
+    "incorrect_answers": [
+      "Tyrannosaurus Rex",
+      "Velociraptor",
+      "Suchomimus"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the name of the planet in \"Aliens\"?",
+    "correct_answer": "LV-426",
+    "incorrect_answers": [
+      "Weyland Yutani Corporation Base",
+      "FR-838",
+      "DI-621"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Who directed the Kill Bill movies?",
+    "correct_answer": "Quentin Tarantino",
+    "incorrect_answers": [
+      "Arnold Schwarzenegger",
+      "David Lean",
+      "Stanley Kubrick"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who directed the 2015 movie \"The Revenant\"?",
+    "correct_answer": "Alejandro G. Iñárritu",
+    "incorrect_answers": [
+      "Christopher Nolan",
+      "David Fincher",
+      "Wes Anderson"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the Mad Max franchise, what type of car is the Pursuit Special driven by Max?",
+    "correct_answer": "Ford Falcon",
+    "incorrect_answers": [
+      "Holden Monaro",
+      "Chrysler Valiant Charger",
+      "Pontiac Firebird"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?",
+    "correct_answer": "Ewan McGregor",
+    "incorrect_answers": [
+      "Alec Guinness",
+      "Hayden Christensen",
+      "Liam Neeson"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the 1979 British film \"Quadrophenia\" what is the name of the seaside city the mods are visiting?",
+    "correct_answer": "Brighton",
+    "incorrect_answers": [
+      "Eastbourne",
+      "Mousehole",
+      "Bridlington"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?",
+    "correct_answer": "Westworld",
+    "incorrect_answers": [
+      "Runaway",
+      "Android",
+      "The Terminators"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In which film does Humphrey Bogart say the famous line, \"Here's looking at you, kid\"?",
+    "correct_answer": "Casablanca",
+    "incorrect_answers": [
+      "The Maltese Falcon",
+      "The Treasure of the Sierra Madre",
+      "Citizen Kane"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Star Trek Nemesis\", why was Praetor Shinzon created?",
+    "correct_answer": "To replace Picard as a Romulan Agent",
+    "incorrect_answers": [
+      "To destroy the Enterprise",
+      "To become Picard's friend ",
+      "To steal the Enterprise"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "According to \"Star Wars\" lore, which planet does Obi-Wan Kenobi come from?",
+    "correct_answer": "Stewjon",
+    "incorrect_answers": [
+      "Alderaan",
+      "Tatooine",
+      "Naboo"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What character in the Winnie the Pooh films was added by Disney and does not appear in the original books?",
+    "correct_answer": "Gopher",
+    "incorrect_answers": [
+      "Tigger",
+      "Heffalumps",
+      "Rabbit"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the orange and white bot's name in \"Star Wars: The Force Awakens\"?",
+    "correct_answer": "BB-8",
+    "incorrect_answers": [
+      "BB-3",
+      "AA-A",
+      "R2-D2"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is Lilo's last name from Lilo and Stitch?",
+    "correct_answer": "Pelekai",
+    "incorrect_answers": [
+      "Anoaʻi",
+      "Kealoha",
+      "Kuʻulei"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was the name of the protagonist in the movie Commando (1985)?",
+    "correct_answer": "John Matrix",
+    "incorrect_answers": [
+      "Ben Richards",
+      "Douglas Quaid",
+      "Harry Tasker"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
+    "correct_answer": "Benjamin Franklin Gates",
+    "incorrect_answers": [
+      "Thomas Jefferson Walker",
+      "George Washington Swanson",
+      "John Quincy Beckett"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following films was directed by Ivan Reitman, written by Gary Ross, featured Kevin Kline, and was released in 1993?",
+    "correct_answer": "Dave",
+    "incorrect_answers": [
+      "John",
+      "Will",
+      "Carl"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which one of these actors is said to be cut from the film 'E.T. the Extra-Terrestrial'?",
+    "correct_answer": "Harrison Ford",
+    "incorrect_answers": [
+      "Michael J. Fox",
+      "Andy Kaufman",
+      "Arnold Schwarzenegger"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which actor plays the character \"Tommy Jarvis\" in \"Friday the 13th: The Final Chapter\" (1984)?",
+    "correct_answer": "Corey Feldman",
+    "incorrect_answers": [
+      "Macaulay Culkin",
+      "Mel Gibson",
+      "Mark Hamill"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who directed \"E.T. the Extra-Terrestrial\" (1982)?",
+    "correct_answer": "Steven Spielberg",
+    "incorrect_answers": [
+      "Stanley Kubrick",
+      "James Cameron",
+      "Tim Burton"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "When does \"Rogue One: A Star Wars Story\" take place chronologically in the series?",
+    "correct_answer": "Between Episode 3 and 4",
+    "incorrect_answers": [
+      "After Episode 6",
+      "Before Episode 1",
+      "Between Episode 4 and 5"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In order to cut costs, what were most of the extras of Mad Max (1979) paid with?",
+    "correct_answer": "Beer",
+    "incorrect_answers": [
+      "Fast food",
+      "Food stamps",
+      "They weren't paid"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "The 1939 movie \"The Wizard of Oz\" contained a horse that changed color, what material did they use to achieve this effect?",
+    "correct_answer": "Gelatin",
+    "incorrect_answers": [
+      "Dye",
+      "Paint",
+      "CGI Effect"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following James Bond villains is not affiliated with the SPECTRE organization?",
+    "correct_answer": "Auric Goldfinger",
+    "incorrect_answers": [
+      "Dr. Julius No",
+      "Rosa Klebb",
+      "Emilio Largo"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who was the director of \"Scott Pilgrim vs. the World (2010)\"?",
+    "correct_answer": "Edgar Wright",
+    "incorrect_answers": [
+      "Phil Lord",
+      "Chris Miller",
+      "Seth Rogan"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What historical time period was the center of the Assassin’s Creed movie (2016)?",
+    "correct_answer": "Spanish Inquisition",
+    "incorrect_answers": [
+      "Victorian England",
+      "French Revolution",
+      "Colonial America"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Youtuber Jerma985's 2014 film \"Rat Movie: Mystery of the Mayan Treasure,\" who is the man who tries to steal the Mayan Treasure?",
+    "correct_answer": "Dick Dastardly Richards",
+    "incorrect_answers": [
+      "Gabe \"The Glue Man\" Degrossi",
+      "Bootleg Duck Dynasty Byeah Batman",
+      "Demon Lord Zeraxos"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 1986 film \"The Wraith\", what concept car is used for the Turbo Interceptor?",
+    "correct_answer": "Dodge M4S",
+    "incorrect_answers": [
+      "Pontiac Banshee",
+      "General Motors Firebird",
+      "Dodge Copperhead"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What was the first monster to appear alongside Godzilla?",
+    "correct_answer": "Anguirus",
+    "incorrect_answers": [
+      "King Kong",
+      "Mothra",
+      "King Ghidora"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "\"The first rule is: you don't talk about it\" is a reference to which movie?",
+    "correct_answer": "Fight Club",
+    "incorrect_answers": [
+      "The Island",
+      "Unthinkable",
+      "American Pie"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who plays Alice in the Resident Evil movies?",
+    "correct_answer": "Milla Jovovich",
+    "incorrect_answers": [
+      "Madison Derpe",
+      "Milla Johnson",
+      "Kim Demp"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the movie \"Scream\" who is Ghost Face?",
+    "correct_answer": "Billy Loomis and Stu Macher",
+    "incorrect_answers": [
+      "Dewey Riley",
+      "Sidney Prescott",
+      "Archie Prescott and Philip Marv"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In what year was the first Indian movie submitted for an Oscar?",
+    "correct_answer": "1957",
+    "incorrect_answers": [
+      "1962",
+      "1938",
+      "1954"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "This trope refers to minor characters that are killed off to show how a monster works.",
+    "correct_answer": "Red Shirt",
+    "incorrect_answers": [
+      "Minions",
+      "Expendables",
+      "Cannon Fodder"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What year did the movie \"Napoleon Dynamite\" come out?",
+    "correct_answer": "2004",
+    "incorrect_answers": [
+      "2002",
+      "2003",
+      "2005"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of these Movies was NOT released in 1996?",
+    "correct_answer": "Gladiator",
+    "incorrect_answers": [
+      "Independence Day",
+      "The Rock",
+      "Mission: Impossible"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of these films is NOT set in Los Angeles?",
+    "correct_answer": "RoboCop",
+    "incorrect_answers": [
+      "Blade Runner",
+      "The Terminator",
+      "Predator 2"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The 2016 Disney animated film 'Moana' is based on which culture?",
+    "correct_answer": "Polynesian",
+    "incorrect_answers": [
+      "Native American",
+      "Japanese",
+      "Nordic"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which 1994 film did Roger Ebert famously despise, saying \"I hated hated hated hated hated this movie\".",
+    "correct_answer": "North",
+    "incorrect_answers": [
+      "3 Ninjas Kick Back",
+      "The Santa Clause",
+      "Richie Rich"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Actress Susan Sarandon caught pneumonia during filming of which movie?",
+    "correct_answer": "The Rocky Horror Picture Show",
+    "incorrect_answers": [
+      "Thelma and Louise",
+      "Dead Man Walking",
+      "Enchanted"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What did the first moving picture depict?",
+    "correct_answer": "A galloping horse",
+    "incorrect_answers": [
+      "A woman in a dress",
+      "A man walking",
+      "A crackling fire"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Daniel Radcliffe became a global star in the film industry due to his performance in which film franchise?",
+    "correct_answer": "Harry Potter",
+    "incorrect_answers": [
+      "Ted",
+      "Spy Kids",
+      "Pirates of the Caribbean "
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which James Bond film had the theme song written and performed by English singer-songwriter Adele?",
+    "correct_answer": "Skyfall",
+    "incorrect_answers": [
+      "Casino Royale",
+      "Quantum Solace",
+      "Spectre"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the \"Jurassic Park\" universe, what is the name of the island that contains InGen's Site B?",
+    "correct_answer": "Isla Sorna",
+    "incorrect_answers": [
+      "Isla Nublar",
+      "Isla Pena",
+      "Isla Muerta"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Who played Baron Victor Frankestein in the 1957 Hammer horror film \"The Curse of Frankenstein\"?",
+    "correct_answer": "Peter Cushing",
+    "incorrect_answers": [
+      "Boris Karloff",
+      "Vincent Price",
+      "Lon Chaney Jr."
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the movie \"V for Vendetta,\" what is the date that masked vigilante \"V\" urges people to remember?",
+    "correct_answer": "November 5th",
+    "incorrect_answers": [
+      "November 6th",
+      "November 4th",
+      "September 5th"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the movie \"Cast Away\" the main protagonist's best friend while on the island is named",
+    "correct_answer": "Wilson",
+    "incorrect_answers": [
+      "Carson",
+      "Jackson",
+      "Willy"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Johnny Depp made his big-screen acting debut in which film?",
+    "correct_answer": "A Nightmare on Elm Street",
+    "incorrect_answers": [
+      "My Bloody Valentine",
+      "Halloween",
+      "Friday the 13th"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which DC superhero was NOT included in the 2017 movie \"Justice League\"?",
+    "correct_answer": "Green Arrow",
+    "incorrect_answers": [
+      "Batman",
+      "Cyborg",
+      "Wonder Woman"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In what year was the movie \"Police Academy\" released?",
+    "correct_answer": "1984",
+    "incorrect_answers": [
+      "1986",
+      "1985",
+      "1983"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which film has been critically regarded as the best film of all time?",
+    "correct_answer": "Citizen Kane",
+    "incorrect_answers": [
+      "Avatar",
+      "The Godfather Part II",
+      "The Room"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "The film Mad Max: Fury Road features the Dies Irae  from which composer's requiem?",
+    "correct_answer": "Verdi",
+    "incorrect_answers": [
+      "Mozart",
+      "Berlioz",
+      "Brahms"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In 2012, which movie won every category in the 32nd \"Golden Raspberry Awards\"?",
+    "correct_answer": "Jack and Jill",
+    "incorrect_answers": [
+      "The Girl with the Dragon Tattoo",
+      "Thor",
+      "The King's Speech"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "In the 2014 film \"Birdman\", what is the primary instrument in the score?",
+    "correct_answer": "Drums",
+    "incorrect_answers": [
+      "Saxophone",
+      "Violin",
+      "Actual Live Birds Singing"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the movie Gremlins, after what time of day should you not feed Mogwai?",
+    "correct_answer": "Midnight",
+    "incorrect_answers": [
+      "Evening",
+      "Morning",
+      "Afternoon"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which actress danced the twist with John Travolta in 'Pulp Fiction'?",
+    "correct_answer": "Uma Thurman",
+    "incorrect_answers": [
+      "Kathy Griffin",
+      "Pam Grier",
+      "Bridget Fonda"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Jurassic World\", which company purchases InGen and creates Jurassic World?",
+    "correct_answer": "Masrani Global Corporation ",
+    "incorrect_answers": [
+      "Biology Synthetics Technologies",
+      "International Genetics Incorporated",
+      "International Genetic Technologies"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of these actors have NOT played Spiderman in the movies?",
+    "correct_answer": "Michael Cera",
+    "incorrect_answers": [
+      "Tobey Maguire",
+      "Andrew Garfield",
+      "Tom Holland"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the dog that played Toto in the 1939 film \"The Wizard of Oz\"?",
+    "correct_answer": "Terry",
+    "incorrect_answers": [
+      "Tommy",
+      "Teddy",
+      "Toto"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
+    "correct_answer": "1992 Ford Explorer XLT",
+    "incorrect_answers": [
+      "1992 Toyota Land Cruiser",
+      "1992 Jeep Wrangler YJ Sahar",
+      "Mercedes M-Class"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What was Humphrey Bogart's middle name?",
+    "correct_answer": "DeForest",
+    "incorrect_answers": [
+      "DeWinter",
+      "Steven",
+      "Bryce"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of the following is NOT a quote from the 1942 film Casablanca? ",
+    "correct_answer": "\"Frankly, my dear, I don't give a damn.\"",
+    "incorrect_answers": [
+      "\"Here's lookin' at you, kid.\"",
+      "“Of all the gin joints, in all the towns, in all the world, she walks into mine…”",
+      "\"Round up the usual suspects.\""
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the species of the \"Predator\" in the 1987 movie \"Predator\"?",
+    "correct_answer": "Yautja",
+    "incorrect_answers": [
+      "Xenomorph",
+      "Praetorian",
+      "Phocrex"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What was the name of the actor who played Leatherface in the 1974 horror film, The Texas Chainsaw Massacre?",
+    "correct_answer": "Gunnar Hansen",
+    "incorrect_answers": [
+      "Edwin Neal",
+      "John Dugan",
+      "Joe Bill Hogan"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of the following actors does not play a role in the movie \"The Usual Suspects?\"",
+    "correct_answer": "Steve Buscemi",
+    "incorrect_answers": [
+      "Kevin Spacey",
+      "Benicio Del Toro",
+      "Gabriel Byrne"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "For the film \"Raiders of The Lost Ark\", what was Harrison Ford sick with during the filming of the Cairo chase?",
+    "correct_answer": "Dysentery",
+    "incorrect_answers": [
+      "Anemia",
+      "Constipation",
+      "Acid Reflux "
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which of the following films was NOT directed by Quentin Tarantino?",
+    "correct_answer": "From Dusk till Dawn",
+    "incorrect_answers": [
+      "Jackie Brown",
+      "Pulp Fiction",
+      "Reservoir Dogs"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What were the Chilled Monkey Brains made from during Indiana Jones and the Temple of Doom?",
+    "correct_answer": "Custard and Raspberry Sauce",
+    "incorrect_answers": [
+      "Strawberry Ice Cream",
+      "Cherry Yogurt",
+      "Raspberry Sorbet"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the birth name of Michael Keaton?",
+    "correct_answer": "Michael Douglas",
+    "incorrect_answers": [
+      "Michael Fox",
+      "Michael Richards",
+      "Michael Kane"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which was the first of Alfred Hitchcock's movies to be filmed in colour?",
+    "correct_answer": "Rope",
+    "incorrect_answers": [
+      "Psycho",
+      "Vertigo",
+      "Rebecca"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which of these actors/actresses is NOT a part of the cast for the 2016 movie \"Suicide Squad\"?",
+    "correct_answer": "Scarlett Johansson",
+    "incorrect_answers": [
+      "Jared Leto",
+      "Will Smith",
+      "Margot Robbie"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is the name of the queen's pet in A Bug's Life?",
+    "correct_answer": "Aphie",
+    "incorrect_answers": [
+      "Flik",
+      "Hopper",
+      "Dot"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"ALF\", what was ALF's real name?",
+    "correct_answer": "Gordon Shumway",
+    "incorrect_answers": [
+      "Gordon Milipp",
+      "Gordon Foster",
+      "Gordon von Gam"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+    "correct_answer": "Wilson",
+    "incorrect_answers": [
+      "Friday",
+      "Jones",
+      "Billy"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the movie \"Back to the Future,\" what speed does Doc Brown's DeLorean need to reach in order to travel through time?",
+    "correct_answer": "88 mph",
+    "incorrect_answers": [
+      "77 mph",
+      "100 mph",
+      "70 mph"
+    ],
+    "category": "Entertainment: Film",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In \"It's Always Sunny in Philadelphia\" what was the name of Frank's wrestling persona?",
+    "correct_answer": "The Trash Man",
+    "incorrect_answers": [
+      "Bird of War",
+      "Day Man",
+      "The Maniac"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "When did the TV show Rick and Morty first air on Adult Swim?",
+    "correct_answer": "2013",
+    "incorrect_answers": [
+      "2014",
+      "2016",
+      "2015"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In \"Star Trek\", what sauce is commonly used by Klingons on bregit lung?",
+    "correct_answer": "Grapok sauce",
+    "incorrect_answers": [
+      "Gazorpazorp pudding",
+      "Sweet chili sauce",
+      "Grapork sauce"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which Star Trek race advances itself through assimilation?",
+    "correct_answer": "Borg",
+    "incorrect_answers": [
+      "Vulcan",
+      "Betazoid",
+      "Klingon"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In the TV show \"Mad Men\", what was Donald Draper's birthname?",
+    "correct_answer": "Richard \"Dick\" Whitman",
+    "incorrect_answers": [
+      "Donald Draper",
+      "John Ashbury",
+      "Michael \"Mikey\" Wilhelm"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Cesar Romero played which iconic Batman villain from the 1960's TV show?",
+    "correct_answer": "The Joker",
+    "incorrect_answers": [
+      "The Penguin",
+      "The Riddler",
+      "Mr. Freeze"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+    "correct_answer": "Pinhead",
+    "incorrect_answers": [
+      "Starfish",
+      "Larry",
+      "Dirty Dan"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the name of the pirate that sings the intro to \"Spongebob Squarepants\"?",
+    "correct_answer": "Painty",
+    "incorrect_answers": [
+      "Patchy",
+      "Lloyd",
+      "Larry"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "hard"
+  },
+  {
+    "question": "What TV show featured older women named Blanche, Rose, Dorothy and Sophia?",
+    "correct_answer": "The Golden Girls",
+    "incorrect_answers": [
+      "Cheers",
+      "The Wonder Years",
+      "Family Ties"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Who was the original voice actor of Shaggy Rogers in Scooby-Doo?",
+    "correct_answer": "Casey Kasem",
+    "incorrect_answers": [
+      "Dante Basco",
+      "Billy West",
+      "Frank Welker"
+    ],
+    "category": "Entertainment: Television",
+    "difficulty": "medium"
+  }
+]
